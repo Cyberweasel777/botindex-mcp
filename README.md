@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/cyberweasel777-botindex-mcp-badge.png)](https://mseep.ai/app/cyberweasel777-botindex-mcp)
+
 # BotIndex MCP Server — Crypto Market Intelligence
 
 > **Not another data feed. A convergence intelligence engine.**
